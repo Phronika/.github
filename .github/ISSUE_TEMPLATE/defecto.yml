@@ -1,0 +1,46 @@
+name: Defecto
+description: "Algo que dejó de funcionar, o que nunca funcionó bien."
+labels: ["tipo:defecto"]
+body:
+  - type: markdown
+    attributes:
+      value: "Algo no funciona como debe. Una ficha por pedido; los cuatro campos son obligatorios."
+  - type: input
+    id: quien
+    attributes:
+      label: ¿Quién lo pide?
+      description: Nombre y cargo; o la alarma o la comprobación que lo abrió.
+    validations:
+      required: true
+  - type: textarea
+    id: palabras
+    attributes:
+      label: Sus palabras, tal cual
+      description: Lo que dijo o escribió, sin resumir ni corregir.
+    validations:
+      required: true
+  - type: textarea
+    id: para_que
+    attributes:
+      label: ¿Para qué?
+      description: Qué gana quien lo pide cuando esté hecho.
+    validations:
+      required: true
+  - type: textarea
+    id: comprobacion
+    attributes:
+      label: ¿Cómo sabremos que quedó bien?
+      description: Mejor un comando, o algo que cualquiera pueda ver en producción.
+    validations:
+      required: true
+  - type: dropdown
+    id: en_produccion
+    attributes:
+      label: ¿Pasa en producción?
+      description: Si pasa en producción, se atiende antes que lo nuevo.
+      options:
+        - "No"
+        - "Sí"
+      default: 0
+    validations:
+      required: true
